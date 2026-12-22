@@ -146,51 +146,8 @@ Data_Analyst_Internship_Task_01/
 |-- README.md
 |-- requirements.txt
 
-## 9. How to Run the Project
 
-### Step 1: Navigate to the project directory
 
-```powershell
-cd D:\Nisha\Data_Analyst_Internship_Task_01
-```
-
-### Step 2: Create a virtual environment
-
-```powershell
-python -m venv .venv
-```
-
-### Step 3: Activate the virtual environment
-
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
-
-### Step 4: Install the required libraries
-
-```powershell
-python -m pip install -r requirements.txt
-```
-
-### Step 5: Run the data inspection script
-
-```powershell
-python .\scripts\data_inspection.py
-```
-
-### Step 6: Run the data cleaning script
-
-```powershell
-python .\scripts\data_cleaning.py
-```
-
-### Step 7: Run the data validation script
-
-```powershell
-python .\scripts\data_validation.py
-```
-
-## 10. Generated Output Files
 
 | File | Description |
 |---|---|
