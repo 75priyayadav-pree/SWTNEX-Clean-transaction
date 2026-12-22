@@ -1,0 +1,5 @@
+Constraint violation validation
+Assumption documented: quantity must be greater than zero.
+Test input: quantity = 0.
+Observed: Constraint condition flags the value as invalid.
+Result: PASS

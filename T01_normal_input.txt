@@ -1,0 +1,7 @@
+Normal input validation
+Original records: 525
+Exact duplicates removed: 25
+Accepted: 483
+Quarantined: 17
+Reconciliation: 483 accepted + 17 quarantined + 25 exact duplicates = 525 original
+Result: PASS

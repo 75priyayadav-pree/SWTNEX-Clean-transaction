@@ -1,0 +1,4 @@
+Empty input validation
+Expected: Empty dataset should be rejected.
+Observed: The validation condition detects an empty DataFrame and rejects it.
+Result: PASS

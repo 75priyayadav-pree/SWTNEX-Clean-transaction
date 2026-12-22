@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,Processing completes and record counts reconcile to 525,483 accepted + 17 quarantined + 25 exact duplicates = 525 original,PASS,evidence/T01_normal_input.txt; output/quality-log.csv
+T02,Missing or empty input,Empty input is rejected with a clear validation message,Empty input detected and rejected by validation check,PASS,evidence/T02_empty_input.txt
+T03,Constraint violation,A transaction with quantity <= 0 is rejected,Quantity = 0 detected as invalid by constraint check,PASS,evidence/T03_constraint_violation.txt

@@ -1,0 +1,10 @@
+operation,count,details
+Original records,525,Loaded from supplied retail-sales-raw.csv
+Exact duplicate rows removed,25,Kept first occurrence; removed exact full-row duplicates only
+Records after exact deduplication,500,Original records minus exact duplicates
+Invalid dates after deduplication,10,Strict YYYY-MM-DD parsing; invalid rows quarantined
+Missing unit_price after deduplication,8,Rows with missing unit_price quarantined
+Quarantined records,17,Union of invalid-date and missing-price rows; overlap counted once
+Accepted clean records,483,Valid date and non-missing unit_price
+Category labels standardized,4,Trimmed whitespace and title-cased accepted categories
+Returned records set to zero sales,39,sales_amount set to 0 for returned=1
